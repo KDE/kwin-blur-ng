@@ -99,5 +99,3 @@ void BlurBehind::componentComplete()
     connect(this, &QQuickItem::visibleChanged, this, &BlurBehind::refresh);
     connect(window(), &QWindow::visibilityChanged, this, &BlurBehind::refresh);
 }
-
-#include "blurbehind.moc"
